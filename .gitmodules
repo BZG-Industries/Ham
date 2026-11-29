@@ -1,0 +1,3 @@
+[submodule "mcHF"]
+	path = mcHF
+	url = https://github.com/BZG-Industries/mcHF.git
